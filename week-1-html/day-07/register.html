@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CodeStart - Register</title>
+  </head>
+  <body>
+    <header>
+      <h1>Join the Next Course</h1>
+      <nav aria-label="Main navigation">
+        <a href="index.html">Home</a> |
+        <a href="about.html">About</a> |
+        <a href="marks.html">Marksheet</a> |
+        <a href="register.html" aria-current="page">Register</a>
+      </nav>
+    </header>
+
+    <main>
+      <p>Complete the form below. Fields marked with * are required.</p>
+
+      <form action="#" method="post">
+        <p>
+          <label for="name">Full name *</label><br>
+          <input id="name" name="name" type="text" autocomplete="name" required>
+        </p>
+
+        <p>
+          <label for="email">Email *</label><br>
+          <input id="email" name="email" type="email" autocomplete="email" required>
+        </p>
+
+        <p>
+          <label for="course">Choose a course *</label><br>
+          <select id="course" name="course" required>
+            <option value="">Select one</option>
+            <option value="css">CSS Basics</option>
+            <option value="javascript">JavaScript Basics</option>
+          </select>
+        </p>
+
+        <fieldset>
+          <legend>Preferred learning format *</legend>
+          <label>
+            <input name="format" type="radio" value="online" required>
+            Online
+          </label>
+          <label>
+            <input name="format" type="radio" value="classroom">
+            Classroom
+          </label>
+        </fieldset>
+
+        <p>
+          <label for="message">Questions or comments</label><br>
+          <textarea id="message" name="message" rows="5" cols="45"></textarea>
+        </p>
+
+        <button type="submit">Register</button>
+      </form>
+    </main>
+
+    <footer>
+      <p><small>&copy; 2026 CodeStart</small></p>
+    </footer>
+  </body>
+</html>

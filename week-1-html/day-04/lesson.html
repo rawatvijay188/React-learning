@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Day 4 - Tables</title>
+  </head>
+  <body>
+    <h1>Day 4: Tables</h1>
+    <p>Use tables for data with meaningful rows and columns, not for layout.</p>
+
+    <table border="1">
+      <caption>Weekly Class Schedule</caption>
+      <thead>
+        <tr>
+          <th scope="col">Day</th>
+          <th scope="col">Topic</th>
+          <th scope="col">Duration</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <th scope="row">Monday</th>
+          <td>HTML structure</td>
+          <td>1 hour</td>
+        </tr>
+        <tr>
+          <th scope="row">Tuesday</th>
+          <td>Text elements</td>
+          <td>1 hour</td>
+        </tr>
+        <tr>
+          <th scope="row">Wednesday</th>
+          <td>Links and images</td>
+          <td>1.5 hours</td>
+        </tr>
+      </tbody>
+      <tfoot>
+        <tr>
+          <th scope="row" colspan="2">Total</th>
+          <td>3.5 hours</td>
+        </tr>
+      </tfoot>
+    </table>
+
+    <p>
+      The temporary <code>border</code> attribute makes the structure visible.
+      In a styled website, CSS should control the borders.
+    </p>
+  </body>
+</html>
