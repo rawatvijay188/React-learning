@@ -1,11 +1,21 @@
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
+
+const STORAGE_KEY = 'todos';
+const defaultTodos = [
+  { id: 1, text: 'Learn React', completed: false },
+  { id: 2, text: 'Create todo page', completed: true }
+];
 
 function TodoPage() {
-  const [todos, setTodos] = useState([
-    { id: 1, text: 'Learn React', completed: false },
-    { id: 2, text: 'Create todo page', completed: true }
-  ]);
+  const [todos, setTodos] = useState(() => {
+    const savedTodos = localStorage.getItem(STORAGE_KEY);
+    return savedTodos ? JSON.parse(savedTodos) : defaultTodos;
+  });
   const [task, setTask] = useState('');
+
+  useEffect(() => {
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(todos));
+  }, [todos]);
 
   const addTodo = (event) => {
     event.preventDefault();
